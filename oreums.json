@@ -4,6 +4,7 @@
   "storyIntro": "아이고, 어서 오라. 나가 설문대할망이여. 치마폭에 흙을 퍼 날라 한라산도 쌓고 오름도 하나하나 빚었지. 치마 터진 구멍으로 흙이 새어 나와 오름이 삼백예순 개가 넘게 되었다는 말이 있주게. 그중 여섯 곳을 나가 들려주마.",
   "storyOutro": "자, 이만하면 됐저. 오름 오를 땐 천천히, 바람 소리도 들어 가멍 다녀오라이.",
   "note": "높이랑 걷는 시간은 대충 그만하다 싶은 거여. 자료 따라, 걸음 따라 조금씩 달라지메. 걷는 시간은 [최소, 최대] 분입니다. 새로 넣은 19곳(verified: false)의 높이·시간·난이도·동행·분위기·비 오는 날 가능 여부는 일반 정보와 제 판단으로 정리한 값이라, 가기 전에 공식 안내(제주관광공사, 각 오름 탐방 안내)로 확인해야 합니다.",
+  "checkLegend": "needsCheck는 사실과 다를 수 있어 확인이 필요한 항목입니다. 높음은 소재지·시간·운영처럼 틀리면 곤란한 값에 의심이 있는 곳, 보통은 일반 정보와 제 판단으로 채운 값입니다. 기존 6곳은 난이도·비 오는 날 가능 여부처럼 새로 붙인 판단 값만 표시했습니다.",
   "fieldGuide": {
     "region": "섬을 크게 나눈 대략의 구분입니다. 동·서·남·북은 그 방향의 해안과 가까운 곳, 중산간은 한라산 아래 내륙의 높은 곳입니다.",
     "difficulty": "쉬움(가볍게 걷는 길, 어린이·어르신도 가능) · 보통(오르막이나 계단이 있어 숨이 참) · 어려움(길고 가팔라 체력이 필요함)",
@@ -14,6 +15,8 @@
   "oreums": [
     {
       "id": 1,
+      "needsCheck": ["difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "성산일출봉",
       "location": "제주 서귀포시 성산읍 성산리",
       "region": "동",
@@ -33,6 +36,8 @@
     },
     {
       "id": 2,
+      "needsCheck": ["difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "새별오름",
       "location": "제주 제주시 애월읍 봉성리",
       "region": "서",
@@ -52,6 +57,9 @@
     },
     {
       "id": 3,
+      "needsCheck": ["walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "한 바퀴 시간이 [20, 20]으로 최소와 최대가 같아 다시 확인해야 합니다.",
       "name": "다랑쉬오름",
       "location": "제주 제주시 구좌읍 세화리",
       "region": "동",
@@ -71,6 +79,8 @@
     },
     {
       "id": 4,
+      "needsCheck": ["difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "용눈이오름",
       "location": "제주 제주시 구좌읍 종달리",
       "region": "동",
@@ -90,6 +100,8 @@
     },
     {
       "id": 5,
+      "needsCheck": ["difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "따라비오름",
       "location": "제주 서귀포시 표선면 가시리",
       "region": "중산간",
@@ -109,6 +121,8 @@
     },
     {
       "id": 6,
+      "needsCheck": ["difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "아부오름",
       "location": "제주 제주시 구좌읍 송당리",
       "region": "동",
@@ -128,6 +142,8 @@
     },
     {
       "id": 7,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "도두봉",
       "location": "제주 제주시 도두동",
       "region": "북",
@@ -145,6 +161,8 @@
     },
     {
       "id": 8,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "사라봉",
       "location": "제주 제주시 건입동",
       "region": "북",
@@ -162,6 +180,9 @@
     },
     {
       "id": 9,
+      "needsCheck": ["location", "elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "소재지(건입동·화북동)와 높이가 자료마다 다를 수 있습니다.",
       "name": "별도봉",
       "location": "제주 제주시 건입동",
       "region": "북",
@@ -179,6 +200,9 @@
     },
     {
       "id": 10,
+      "needsCheck": ["location", "elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "소재지(삼양동)와 높이를 다시 확인해야 합니다.",
       "name": "원당봉",
       "location": "제주 제주시 삼양동",
       "region": "북",
@@ -196,6 +220,8 @@
     },
     {
       "id": 11,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "서우봉",
       "location": "제주 제주시 조천읍 함덕리",
       "region": "북",
@@ -213,6 +239,8 @@
     },
     {
       "id": 12,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "지미봉",
       "location": "제주 제주시 구좌읍 종달리",
       "region": "동",
@@ -230,6 +258,9 @@
     },
     {
       "id": 13,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "탐방이 예약제이고 코스별 시간이 달라 정확한 시간과 운영 여부를 확인해야 합니다.",
       "name": "거문오름",
       "location": "제주 제주시 조천읍 선흘리",
       "region": "북",
@@ -247,6 +278,8 @@
     },
     {
       "id": 14,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk", "summary"],
+      "needsCheckLevel": "보통",
       "name": "금오름",
       "location": "제주 제주시 한림읍 금악리",
       "region": "서",
@@ -264,6 +297,8 @@
     },
     {
       "id": 15,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk", "moodTags"],
+      "needsCheckLevel": "보통",
       "name": "높은오름",
       "location": "제주 제주시 구좌읍 송당리",
       "region": "동",
@@ -281,6 +316,9 @@
     },
     {
       "id": 16,
+      "needsCheck": ["location", "elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "소재지(성산읍 수산리)가 맞는지 확인해야 합니다.",
       "name": "백약이오름",
       "location": "제주 서귀포시 성산읍 수산리",
       "region": "동",
@@ -298,6 +336,9 @@
     },
     {
       "id": 17,
+      "needsCheck": ["location", "elevationM", "walkMinutes", "difficulty", "rainOk", "moodTags", "summary"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "소재지와 특징 정보가 부족해 전체를 다시 확인해야 합니다.",
       "name": "안돌오름",
       "location": "제주 제주시 구좌읍 송당리",
       "region": "동",
@@ -315,6 +356,8 @@
     },
     {
       "id": 18,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk", "summary"],
+      "needsCheckLevel": "보통",
       "name": "영주산",
       "location": "제주 서귀포시 성산읍 신산리",
       "region": "동",
@@ -332,6 +375,8 @@
     },
     {
       "id": 19,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "물영아리오름",
       "location": "제주 서귀포시 남원읍 수망리",
       "region": "중산간",
@@ -349,6 +394,9 @@
     },
     {
       "id": 20,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "정상까지 시간과 난이도 차이가 큽니다. 공식 탐방 안내를 확인하세요.",
       "name": "큰노꼬메오름",
       "location": "제주 제주시 애월읍 유수암리",
       "region": "중산간",
@@ -366,6 +414,9 @@
     },
     {
       "id": 21,
+      "needsCheck": ["elevationM", "walkMinutes", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "입장료, 개방 시간, 산책 시간을 공식 안내로 확인해야 합니다.",
       "name": "산굼부리",
       "location": "제주 제주시 조천읍 교래리",
       "region": "중산간",
@@ -383,6 +434,8 @@
     },
     {
       "id": 22,
+      "needsCheck": ["walkMinutes", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "송악산",
       "location": "제주 서귀포시 대정읍 상모리",
       "region": "남",
@@ -400,6 +453,9 @@
     },
     {
       "id": 23,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "높음",
+      "needsCheckReason": "높이는 정상 표고이고 탐방 시작 지점이 높아 시간과 난이도를 공식 안내로 확인해야 합니다.",
       "name": "어승생악",
       "location": "제주 제주시 해안동",
       "region": "중산간",
@@ -417,6 +473,8 @@
     },
     {
       "id": 24,
+      "needsCheck": ["elevationM", "walkMinutes", "difficulty", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "단산",
       "location": "제주 서귀포시 안덕면 사계리",
       "region": "남",
@@ -434,6 +492,8 @@
     },
     {
       "id": 25,
+      "needsCheck": ["walkMinutes", "rainOk"],
+      "needsCheckLevel": "보통",
       "name": "수월봉",
       "location": "제주 제주시 한경면 고산리",
       "region": "서",
